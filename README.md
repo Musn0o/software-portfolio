@@ -43,6 +43,21 @@ Mobile Lern-App für Deutsch (A1–B2) mit Offline-Übersetzung, OCR-Scanner, Au
 
 ---
 
+### Bewerbungshelfer — Anschreiben-Generator & PDF-Bewerbungsmappe
+<p align="center">
+  <a href="https://bewerbungshelfer-six.vercel.app/">
+    <img src="assets/bewerbungshelfer-preview.png" alt="Bewerbungshelfer – bearbeitbare Firmenkarten nach der KI-Recherche" width="720">
+  </a>
+</p>
+
+Kostenlose, datenschutzfreundliche Web-App für Ausbildungsbewerbungen in Deutschland: erstellt pro Firma ein DIN-5008-orientiertes Anschreiben mithilfe eines beliebigen KI-Chatbots per Copy-Paste-Prompt und führt Anschreiben, Lebenslauf und Zeugnisse zu einer komprimierten PDF zusammen. Läuft vollständig im Browser ohne Uploads, mit mehrsprachiger Oberfläche (DE/EN/AR), Bewerbungsliste und Batch-Export. Wird bereits von echten Nutzern für Ausbildungsbewerbungen verwendet.
+
+`React` · `TypeScript` · `Vite` · `Tailwind` · `pdf-lib` · `pdf.js` · `Vercel`
+
+**[Live ansehen](https://bewerbungshelfer-six.vercel.app/)** · **[Repository](https://github.com/Musn0o/Bewerbungshelfer)** · **[Video](https://youtu.be/iYjAwfZAKuY)**
+
+---
+
 ### Denk Fix Online — Echtzeit-Multiplayer-Lernspiel
 <p align="center">
   <img src="assets/denkfix-logo.png" alt="Denk Fix Logo" width="160">
@@ -98,7 +113,8 @@ Endless-Unterwasser-Arcade-Spiel für YouTube Playables mit Cloud-Saves, Rewarde
 ## Technischer Überblick
 
 - **Sprachen:** TypeScript, JavaScript, Python, Dart, Kotlin, SQL, HTML/CSS
-- **Frontend:** React, Next.js, Flutter, Phaser, PySide6
+- **Frontend:** React, Next.js, Vite, Tailwind, Flutter, Phaser, PySide6
+- **PDF & Dokumente:** pdf-lib, pdf.js, Typst
 - **Backend:** Node.js, Express, Socket.IO, REST-APIs
 - **Datenbanken:** PostgreSQL, SQLite, Supabase, Room, Drift
 - **Tools:** Git/GitHub, GitHub Actions, Linux, VS Code, Android Studio, Electron, Vercel, Netlify
