@@ -43,14 +43,14 @@ Mobile Lern-App für Deutsch (A1–B2) mit Offline-Übersetzung, OCR-Scanner, Au
 
 ---
 
-### Bewerbungshelfer — Anschreiben-Generator & PDF-Bewerbungsmappe
+### Bewerbungshelfer — Anschreiben, Lebenslauf & PDF-Bewerbungsmappe
 <p align="center">
   <a href="https://bewerbungshelfer-six.vercel.app/">
     <img src="assets/bewerbungshelfer-preview.png" alt="Bewerbungshelfer – bearbeitbare Firmenkarten nach der KI-Recherche" width="720">
   </a>
 </p>
 
-Kostenlose, datenschutzfreundliche Web-App für Ausbildungsbewerbungen in Deutschland: erstellt pro Firma ein DIN-5008-orientiertes Anschreiben mithilfe eines beliebigen KI-Chatbots per Copy-Paste-Prompt und führt Anschreiben, Lebenslauf und Zeugnisse zu einer komprimierten PDF zusammen. Läuft vollständig im Browser ohne Uploads, mit mehrsprachiger Oberfläche (DE/EN/AR), Bewerbungsliste und Batch-Export. Wird bereits von echten Nutzern für Ausbildungsbewerbungen verwendet.
+Kostenlose, datenschutzfreundliche Web-App für Ausbildungsbewerbungen in Deutschland: erstellt pro Firma ein DIN-5008-orientiertes Anschreiben und einen tabellarischen Lebenslauf in drei Layouts (Classic, Modern, Executive) mithilfe eines beliebigen KI-Chatbots per Copy-Paste-Prompt und führt beides mit Zeugnissen zu einer komprimierten PDF-Bewerbungsmappe zusammen. Läuft vollständig im Browser ohne Uploads, mit mehrsprachiger Oberfläche (DE/EN/AR), Bewerbungsliste und Batch-Export. Wird bereits von echten Nutzern für Ausbildungsbewerbungen verwendet.
 
 `React` · `TypeScript` · `Vite` · `Tailwind` · `pdf-lib` · `pdf.js` · `Vercel`
 
@@ -106,7 +106,6 @@ Endless-Unterwasser-Arcade-Spiel für YouTube Playables mit Cloud-Saves, Rewarde
 | **ClipStitch** | Lokale KI-gestützte Videoproduktion: Szenenplanung, Voiceover, FFmpeg-Assembly | Python, Gradio, FFmpeg, TTS, LLM-APIs | [Repository](https://github.com/Musn0o/clipstitch) |
 | **Depth-Mesh** | Blender-Add-on: Bild → Tiefenkarte → 3D-Mesh mittels ONNX | Python, Blender, ONNX | [Repository](https://github.com/Musn0o/Depth-Mesh) |
 | **Gemma-3-270M LoRA** | Fine-Tuning eines Sprachmodells für Deutsch↔Englisch-Übersetzung | Python, PEFT/LoRA, Hugging Face | [Repository](https://github.com/Musn0o/G3_270M_GE_translate) |
-| **LebenslaufPro** | Streamlit-App zur Erstellung deutscher Bewerbungsmappen mit Typst | Python, Streamlit, Typst | [Repository](https://github.com/Musn0o/LebenslaufPro) |
 
 ---
 
